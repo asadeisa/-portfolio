@@ -8,7 +8,7 @@ const works: Work[] = [
     title: 'Multi-Vendor E-commerce',
     description: `Developed a scalable multi-vendor e-commerce platform using Nuxt 3, TypeScript, and Sass.
 Implemented modular vendor management, dynamic category routing, and SSR for SEO optimization.
-Integrated Stripe for secure payments and Pinia for state management, ensuring fast and reliable UX.`,
+Integrated Stripe for secure payments and Pinia for state management.`,
     tools: ['nuxt', 'vite', 'sass'],
     url: 'https://nuxt-delivaz.netlify.app/en',
     image: '/assets/images/1.png',
@@ -18,37 +18,38 @@ Integrated Stripe for secure payments and Pinia for state management, ensuring f
     title: 'Portfolio Project',
     description: `Led frontend development for an artist portfolio built with Vue 3 (Composition API) and Vite, using Tailwind CSS for styling.
 Translated a Figma UI design into a fully responsive and accessible layout.
-Integrated YouTube video embedding within the portfolio gallery for showcasing dynamic media content.`,
+Integrated YouTube video embedding within the portfolio gallery for showcasing dynamic media content. `,
     tools: ['Vuejs', 'tailwindcss', 'vite'],
     url: 'https://www.hadiawada.com',
     image: '/assets/images/2.png',
   },
-  {
+    {
     id: 3,
-    title: 'Food Ordering Platform',
-    description: `A modern food-ordering SPA developed with Vue 3 and Tailwind CSS, supporting both desktop and mobile users.
-Implemented dynamic menu categories, cart management, and smooth animations using the Composition API.
-Optimized image loading and API requests to ensure fast browsing and order flow.`,
-    tools: ['Vuejs', "Css", "HTML"],
-    url: 'https://burger-spot-demo.netlify.app',
-    image: '/assets/images/3.png',
-
-  },
-  {
-    id: 4,
     title: 'Park And Fetch',
     description: `Built a digital parking platform with mobile-first design, vendor dashboard, and admin analytics.
-Streamlined self-parking workflows and valet management through responsive layouts and modular Vue components.`,
+Streamlined self-parking workflows and valet management through responsive layouts and modular Vue components. <br/> <br/> <br/>`,
     tools: ['Vuejs', "Css", 'HTML'],
     url: 'https://parkandfetch.com/',
     image: '/assets/images/4.png',
 
   },
   {
+    id: 4,
+    title: 'Food Ordering Platform',
+    description: `A modern food-ordering SPA developed with Vue 3 and Tailwind CSS, supporting both desktop and mobile users.
+Implemented dynamic menu categories, cart management, and smooth animations using the Composition API.
+Optimized image loading and API requests to ensure fast browsing.`,
+    tools: ['Vuejs', "Css", "HTML"],
+    url: 'https://burger-spot-demo.netlify.app',
+    image: '/assets/images/3.png',
+
+  },
+
+  {
     id: 5,
     title: 'canteens tech',
     description: `Developed a responsive platform showcasing food and school supplies for students at all grade levels.
-Focused on simple UI architecture using React , reusable components, and Sass-based styling.
+Focused on simple UI architecture using React, reusable components, and Sass-based styling.
 Integrated search filtering and category-based navigation for efficient browsing.`,
     tools: ['Reactjs', 'html', 'sass'],
     url: 'https://canteens-tech.netlify.app',

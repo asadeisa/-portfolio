@@ -177,13 +177,13 @@ const isSmallScreen = ref(false)
     </section>
     <section ref="skillSection" id="skills" class="py-10 lg:py-15 xl:py-20 bg-gray-50 dark:bg-gray-900">
       <Container :class="isSkillSectionElVisible ? 'element-in' : 'element-out'">
-        <LazySkills hydrate-on-idle />
+        <LazySkills :hydrate-on-idle="2000" />
 
       </Container>
     </section>
     <section id="projects" class="py-10 lg:py-15 xl:py-20 bg-white dark:bg-dark">
       <Container>
-        <LazyProjects hydrate-on-idle>
+        <LazyProjects :hydrate-on-idle="3000">
           <div ref="featuredSection" :class="isFeaturedSectionElVisible ? 'element-in' : 'element-out'">
 
           <h2 style="--i :1"
@@ -206,7 +206,7 @@ const isSmallScreen = ref(false)
     </section>
     <section id="contact" class="py-10 lg:py-15 xl:py-20 bg-main">
       <Container>
-        <LazyContactUs hydrate-on-idle />
+        <LazyContactUs :hydrate-on-idle="4000" />
       </Container>
 
     </section>

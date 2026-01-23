@@ -28,7 +28,7 @@ useNamedIntersectionObservers([
     </section>
     <div ref="contactFormSection" class="flex  justify-between my-10 flex-col xs:px-10 sm:px-15 lg:flex-row gap-10" :class="isContactFormSectionElVisible ? 'element-in' : 'element-out'">
       <section class="flex-1 left-section">
-        <h3 class="text-sm md:text-base mb-3 lg:mb-5 xl:mb-7 lg:text-lg xl:text-2xl font-medium ">
+        <h3 class="text-sm md:text-base mb-3 lg:mb-5 xl:mb-7 lg:text-lg xl:text-2xl font-medium first-letter:uppercase lowercase ">
           Get In Touch
         </h3>
         <div class="flex flex-col gap-5 xl:gap-7">
@@ -38,7 +38,7 @@ useNamedIntersectionObservers([
               <SVG class="text-white " name="phone"></SVG>
             </span>
             <div>
-              <p class="text-sm lg:text-base">Phone</p>
+              <p class="text-sm lg:text-base capitalize">Phone</p>
               <p class="text-gray-600 text-sm dark:text-gray-300">+(963) 997 437 142</p>
             </div>
           </div>
@@ -52,7 +52,7 @@ useNamedIntersectionObservers([
 
             </a>
             <div>
-              <p class="text-sm lg:text-base">email</p>
+              <p class="text-sm lg:text-base capitalize">email</p>
               <p class="text-gray-600 text-sm dark:text-gray-300">{{ email }}</p>
             </div>
           </div>
@@ -62,7 +62,7 @@ useNamedIntersectionObservers([
               <SVG class="text-white " name="location"></SVG>
             </span>
             <div>
-              <p class="text-sm lg:text-base">location</p>
+              <p class="text-sm lg:text-base capitalize">location</p>
               <p class="text-gray-600 text-sm dark:text-gray-300">Tartus, Syria</p>
             </div>
           </div>
@@ -72,7 +72,7 @@ useNamedIntersectionObservers([
             class="flex items-center w-full rounded-4xl gap-2 lg:gap-3 xl:gap-4 justify-center  text-sm md:text-base lg:text-lg"
             href="/assets/files/asad-eisa.pdf" download="asad-eisa.pdf" aria-label="Download the asad eisa cv as a PDF">
             <SVG name="download"></SVG>
-            <span>Download My CV</span>
+            <span class="first-letter:uppercase lowercase">Download My CV</span>
           </LazyUiButtonsPrimary>
         </div>
       </section>

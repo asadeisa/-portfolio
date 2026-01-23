@@ -57,7 +57,7 @@ const closeMessage = () => {
 <template>
 
   <div class="lg:w-full mx-4 bg-white dark:bg-main-dark shadow-sm p-3 lg:p-5 xl:p-7 rounded-lg">
-    <Card class="max-w-[90vw] lg:max-w-[700px] m-auto ">
+    <div class="max-w-[90vw] lg:max-w-[700px] m-auto ">
       <input type="hidden" name="_captcha" value="false">
       <div class="flex flex-col gap-1 lg:gap-1.5 xl:gap-2 mb-3 lg:mb-4 xl:mb-5">
         <label for="name" class="text-sm lg:text-base capitalize">name</label>
@@ -78,10 +78,10 @@ const closeMessage = () => {
         </LazyUiInput>
       </div>
       <div class="flex justify-center mt-5 xl:mt-8">
-        <LazyUiButtonsPrimary :hydrate-on-idle="5000" class="text-sm md:text-base rounded-lg w-full items-center flex gap-2 justify-center  lg:text-lg xl:text-xl capitalize"
+        <LazyUiButtonsPrimary :hydrate-on-idle="5000" class="text-sm md:text-base rounded-lg w-full items-center flex gap-2 justify-center  lg:text-lg xl:text-xl "
           :class="loading ? 'opacity-30 pointer-events-none' : ''" @click="handleSubmit">
           <SVG name="send"></SVG>
-          <span class="font-w-300">
+          <span class="font-w-300 first-letter:uppercase lowercase">
             send message
 
           </span>
@@ -101,7 +101,7 @@ const closeMessage = () => {
         </LazyUiMessageSuccess>
       </Transition>
 
-    </Card>
+    </div>
 
   </div>
 </template>
