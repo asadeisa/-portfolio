@@ -9,7 +9,6 @@ interface Skill {
 const skills: Skill[] = [
   { name: 'Vue.js', icon: '⚡', level: '90%', progressColor: 'bg-green-500' },
   { name: 'Nuxt.js', icon: '🚀', level: '85%', progressColor: 'bg-teal-500' },
-  { name: 'React', icon: '⚛️', level: '60%', progressColor: 'bg-blue-500' },
   { name: 'JavaScript/TypeScript', icon: '🟨', level: '95%', progressColor: 'bg-yellow-500' },
   { name: 'HTML/CSS', icon: '🎨', level: '95%', progressColor: 'bg-orange-500' },
   { name: 'Tailwind CSS', icon: '💫', level: '85%', progressColor: 'bg-purple-500' },
@@ -18,6 +17,7 @@ const skills: Skill[] = [
   { name: 'Vite/Webpack', icon: '⚙️', level: '65%', progressColor: 'bg-red-500' },
   
   { name: 'AI Tools', icon: '🤖', level: '70%', progressColor: 'bg-indigo-500' },
+  { name: 'React', icon: '⚛️', level: '40%', progressColor: 'bg-blue-500' },
 ];
 
 

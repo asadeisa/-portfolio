@@ -70,17 +70,8 @@ const { name } = defineProps<{ name: string }>();
       </svg>
 
     </span>
-    <span v-if="name === 'calendar'">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 "
-        data-filename="components/portfolio/AboutSection" data-linenumber="101"
-        data-visual-selector-id="components/portfolio/AboutSection101"
-        data-source-location="components/portfolio/AboutSection:101:18" data-dynamic-content="false">
-        <path d="M8 2v4"></path>
-        <path d="M16 2v4"></path>
-        <rect width="18" height="18" x="3" y="4" rx="2"></rect>
-        <path d="M3 10h18"></path>
-      </svg>
+    <span v-if="name === 'code'">
+    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-terminal" aria-hidden="true"><path d="M12 19h8"></path><path d="m4 17 6-6-6-6"></path></svg>
     </span>
     <span v-if="name == 'star'">
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"

@@ -32,7 +32,7 @@ const isSmallScreen = ref(false)
 // })
 </script>
 <template>
-  <div role="main">
+  <main role="main">
 
     <ThemeToggle  class="fixed top-4 right-0 -translate-x-full z-[1000] mr-2 md:mr-1" />
 
@@ -152,9 +152,9 @@ const isSmallScreen = ref(false)
                 <SVG name="mail" class="text-accent"></SVG>
                 <span class="text-gray-700 dark:text-gray-200 text-sm lg:text-base">{{ email }}</span>
               </section>
-              <section class="flex items-center gap-2">
-                <SVG name="calendar" class="text-accent"></SVG>
-                <span class="text-gray-700 dark:text-gray-200 text-sm lg:text-base">Available now</span>
+              <section class="flex items-center gap-2 text-green-600">
+                <SVG name="code" class=""></SVG>
+                <span class=" text-sm lg:text-base">Available now</span>
               </section>
 
             </div>
@@ -177,7 +177,7 @@ const isSmallScreen = ref(false)
     </section>
     <section ref="skillSection" id="skills" class="py-10 lg:py-15 xl:py-20 bg-gray-50 dark:bg-gray-900">
       <Container :class="isSkillSectionElVisible ? 'element-in' : 'element-out'">
-        <LazySkills :hydrate-on-idle="2000" />
+        <Skills  />
 
       </Container>
     </section>
@@ -210,5 +210,5 @@ const isSmallScreen = ref(false)
       </Container>
 
     </section>
-  </div>
+  </main>
 </template>

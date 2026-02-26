@@ -30,5 +30,8 @@ useHead({
   <div>
     <NuxtPage />
     <NuxtRouteAnnouncer />
+    <footer class="text-center -translate-y-10 opacity-60 text-xs md:text-sm lg:text-base">
+      © 2026 Asad Eisa. All rights reserved.
+    </footer>
   </div>
 </template>
