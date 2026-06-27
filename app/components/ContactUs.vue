@@ -15,6 +15,7 @@ useNamedIntersectionObservers([
   <div>
     <section ref="contactSection" :class="isContactSectionElVisible ? 'element-in' : 'element-out'">
 
+      <p class="term-prompt fade-in text-sm text-center mb-2" style="--i:0; color: var(--term-prompt);" aria-hidden="true">&gt; contact</p>
       <h2 style="--i:1"
         class="fade-in font-w-300 flex w-full justify-center items-center gap-2 text-3xl md:text-4xl xl:text-5xl text-center mb-5 xl:mb-7">
         Let's Work Together
@@ -33,17 +34,6 @@ useNamedIntersectionObservers([
         </h3>
         <div class="flex flex-col gap-5 xl:gap-7">
           <div class="flex items-center gap-2 md:gap-3 connect-footer-icon ">
-            <span
-              class="grid items-center place-items-center rounded-full  to-teal-600 from-blue-600 bg-gradient-to-r p-3.5 lg:p-4 xl:p-5 ">
-              <SVG class="text-white " name="phone"></SVG>
-            </span>
-            <div>
-              <p class="text-sm lg:text-base capitalize">Phone</p>
-              <p class="text-gray-600 text-sm dark:text-gray-300">+(963) 997 437 142</p>
-            </div>
-          </div>
-
-          <div class="flex items-center gap-2 md:gap-3 connect-footer-icon ">
             <a :href="'mailto:'+email" target="_blank" aria-label="Send me an email">
               <span
                 class="grid items-center place-items-center rounded-full  to-teal-600 from-blue-600 bg-gradient-to-r p-3.5 lg:p-4 xl:p-5 ">
@@ -52,7 +42,7 @@ useNamedIntersectionObservers([
 
             </a>
             <div>
-              <p class="text-sm lg:text-base capitalize">email</p>
+              <p class="text-sm lg:text-base capitalize term-prompt">email</p>
               <p class="text-gray-600 text-sm dark:text-gray-300">{{ email }}</p>
             </div>
           </div>
@@ -62,7 +52,7 @@ useNamedIntersectionObservers([
               <SVG class="text-white " name="location"></SVG>
             </span>
             <div>
-              <p class="text-sm lg:text-base capitalize">location</p>
+              <p class="text-sm lg:text-base capitalize term-prompt">location</p>
               <p class="text-gray-600 text-sm dark:text-gray-300">Tartus, Syria</p>
             </div>
           </div>

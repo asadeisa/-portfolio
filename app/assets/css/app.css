@@ -11,8 +11,25 @@
   --shadow: rgba(0, 0, 0, 0.08);
   --hero-border: #d0e2f4;
   --gradient-accent: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  --gray : rgba(17, 24, 39, 0.05) ; 
-  --text : #000 ; 
+  --gray : rgba(17, 24, 39, 0.05) ;
+  --text : #000 ;
+  /* terminal tokens — light values */
+  --term-accent: #16a34a;
+  --term-prompt: #0891b2;
+  --term-bg: #f4f7fb;
+
+  /* console tokens — constant DARK surface in BOTH themes, so the green/cyan
+     accents glow on light mode the same way they do in dark mode. Used by the
+     terminal-output surfaces (work run-log, experience, boot, palette, hint). */
+  --console-bg: #0a0f1a;
+  --console-elev: #111a2b;
+  --console-text: #e6edf6;
+  --console-dim: #93a4bd;
+  --console-accent: #4ade80;
+  --console-prompt: #22d3ee;
+  --console-amber: #fcd34d;
+  --console-border: rgba(255, 255, 255, 0.12);
+  --console-shadow: 0 8px 30px rgba(2, 6, 23, 0.22);
 }
 
 :root.dark {
@@ -28,7 +45,11 @@
   --gradient-accent: linear-gradient(135deg, #4299e1 0%, #3182ce 100%);
   background-image: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
   --gray: rgba(255, 255, 255, 0.05);
-  --text : #fff ; 
+  --text : #fff ;
+  /* terminal tokens — dark values */
+  --term-accent: #4ade80;
+  --term-prompt: #22d3ee;
+  --term-bg: #0a0f1a;
 
 }
 
@@ -54,6 +75,10 @@
   --color-gradient-accent-dark: linear-gradient(135deg, #4299e1 0%, #3182ce 100%);
   --color-gray : var(--gray);
   --breakpoint-xs: 30rem;
+  /* terminal color utilities */
+  --color-term-accent: var(--term-accent);
+  --color-term-prompt: var(--term-prompt);
+  --color-term-bg: var(--term-bg);
 }
 
 body{
